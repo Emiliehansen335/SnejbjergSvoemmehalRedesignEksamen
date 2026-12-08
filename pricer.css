@@ -1,0 +1,411 @@
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: white;
+}
+
+h1, h2, h3 {
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+/* ===== FÆLLES STYLING ===== */
+
+.billetpriser,
+.praktisk-info {
+    padding: 50px 60px;
+}
+
+.billetpriser h3,
+.praktisk-info h3 {
+    font-size: 34px;
+    color: #1B4D57;
+    margin-bottom: 30px;
+}
+
+
+/* ===== BILLETPRISER ===== */
+
+.pris-container {
+    display: flex;
+    gap: 20px;
+}
+
+.pris-kort {
+    flex: 1;
+    padding: 30px;
+    border-radius: 4px;
+}
+
+/* Barn og pensionist */
+.barn {
+    background-color: rgba(15, 180, 214, 0.3);
+    color: #1B4D57;
+}
+
+/* Voksen */
+.voksen {
+    background-color: #1B4D57;
+    color: white;
+}
+
+/* Overskrifter i priskortene */
+.pris-kort h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.voksen h4 {
+    color: #0FB4D6;
+}
+
+/* Billettype og pris */
+.pris-række {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.pris-række p {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.pris {
+    font-size: 40px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Pris pr. besøg */
+.pris-række .pris-besøg {
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 5px;
+    color: black;
+}
+
+.voksen .pris-besøg {
+    color: #0FB4D6;
+}
+
+/* Skillelinje */
+.pris-kort hr {
+    border: none;
+    border-top: 1px solid currentColor;
+    opacity: 0.15;
+    margin: 20px 0;
+}
+
+
+/* ===== BETALING OG PRAKTISK INFO ===== */
+
+.praktisk-info {
+    background-color: rgba(15, 180, 214, 0.3);
+}
+
+/* Container til de tre kort */
+.info-container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Styling af kortene */
+.info-kort {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 4px;
+    border-top: 4px solid #0FB4D6;
+}
+
+/* Overskrifter */
+.info-kort h4 {
+    font-size: 21px;
+    color: #1B4D57;
+    margin-bottom: 12px;
+}
+
+/* Brødtekst */
+.info-kort p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Ikoner */
+.info-ikon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0FB4D6;
+    color: #1B4D57;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* ===== PRIVATE ARRANGEMENTER ===== */
+
+.privat-arrangement {
+    background-color: #1B4D57;
+    padding: 40px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.privat-arrangement h3 {
+    color: white;
+    font-size: 34px;
+}
+
+/* Knap */
+.arrangement-knap {
+    background-color: #D67624;
+    color: white;
+    padding: 20px;
+    border-radius: 4px;
+
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Hover-effekt */
+.arrangement-knap:hover {
+    background-color: #c0702a;
+    color: white;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    background-color: #0FB4D6;
+    color: #1B4D57;
+    padding: 40px 60px 15px;
+    font-size: 15px;
+}
+
+/* De fire kolonner */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* Overskrifter */
+.footer h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Tekst */
+.footer p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* Links */
+.footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Logo */
+.footer-logo {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+/* Følg os vises kun på mobil */
+.footer-følg {
+    display: none;
+}
+
+/* Sociale medier */
+.footer-knapper {
+    display: flex;
+    gap: 8px;
+}
+
+.footer .social-knap {
+    background-color: #D67624;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.footer .social-knap:hover {
+    background-color: #c0702a;
+}
+
+/* Genveje */
+.footer-genveje {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Nederste del */
+.footer-bund {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    border-top: 1px solid white;
+    padding-top: 15px;
+    color: white;
+    font-size: 12px;
+}
+
+.footer-bund p {
+    margin-bottom: 0;
+}
+
+/* Undervisningsformål */
+.footer-undervisning {
+    background-color: #1B4D57;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+
+/* ===== MOBILVERSION ===== */
+
+@media (max-width: 768px) {
+
+    .billetpriser,
+    .praktisk-info {
+        padding: 40px 20px;
+    }
+
+    .billetpriser h3,
+    .praktisk-info h3 {
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    .pris-container,
+    .info-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .pris-kort,
+    .info-kort {
+        padding: 24px;
+    }
+
+    .pris {
+        font-size: 40px;
+    }
+
+    .pris-række p {
+        font-size: 16px;
+    }
+
+    .pris-række .pris-besøg {
+        font-size: 14px;
+    }
+
+    .info-kort h4 {
+        font-size: 16px;
+    }
+    .privat-arrangement {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 20px;
+        gap: 12px;
+    }
+    
+    .privat-arrangement h3 {
+        font-size: 21px;
+    }
+    
+    .arrangement-knap {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    /* ===== FOOTER MOBIL ===== */
+
+.footer {
+    padding: 25px 20px 15px;
+    font-size: 14px;
+}
+
+.footer-container {
+    flex-wrap: wrap;
+    gap: 20px;
+    position: relative;
+    padding-top: 85px;
+}
+
+/* Placering af logo øverst */
+.footer-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 180px;
+}
+
+/* De to kolonner */
+.footer-social {
+    flex: 1;
+}
+
+.footer-besøg {
+    flex: 1.3;
+}
+
+/* Vis Følg os */
+.footer-følg {
+    display: block;
+}
+
+/* Skjul de to andre kolonner */
+.footer-genveje,
+.footer-info {
+    display: none;
+}
+
+/* Knapper under hinanden */
+.footer-knapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* Nederste del */
+.footer-bund {
+    flex-direction: column;
+    text-align: center;
+    border-top: none;
+    gap: 8px;
+}
+}
