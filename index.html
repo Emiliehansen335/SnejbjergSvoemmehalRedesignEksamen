@@ -4,8 +4,146 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Snejbjerg svoemmehal</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <header>
+    <a href="index.html" class="logo">
+      <img src="/billeder/Logo Snejbjerg Svoemmehal.svg" alt="Snejbjerg Svømmehal">
+    </a>
+    <button class="burger" >
+    </button>
+    <nav id="main-nav">
+      <a href="priser.html">Priser</a>
+      <a href="aktiviteter.html">Aktiviteter</a>
+      <a href="arrangementer.html">Arrangementer</a>
+      <a href="om-os.html">Om os</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Velkommen til Snejbjerg svømmehal</h1>
+      <p>Herning Kommunens billigste svømmehal</p>
+      <a href="om-os.html" class="button">Læs mere</a>
+    </section>
+
+    <section class="intro">
+      <div>
+        <h2>Velkommen til Snejbjerg svømmehal, Herning</h2>
+        <p>Snejbjerg Svømmehal er stedet for familiesvømning, motion, leg i vandet og en varm tur i saunaen. Vi ligger kun 5 km fra Herning Torv.</p>
+        <p>Svømmehallen åbnede i 1978 og er stadig byens mødested for motion, leg og fællesskab i vandet.</p>
+      </div>
+      <img src="img/bassin.jpg" alt="Bassinet i Snejbjerg Svømmehal">
+    </section>
+
+    <section class="light">
+      <div class="cards">
+        <article>
+          <h3><strong class="card-symbol"></strong> Priser</h3>
+          <p class="info-row"><strong>Voksen</strong><b>25 kr.</b></p>
+          <p class="info-row"><strong>Barn / pensionist</strong><b>15 kr.</b></p>
+          <p class="info-row"><strong>10-turskort</strong><b>fra 120 kr.</b></p>
+          <p class="info-row"><strong>Betaling</strong><b>MobilePay / kontant</b></p>
+          <a href="priser.html">Se alle priser →</a>
+        </article>
+        <article>
+          <h3><strong class="card-symbol">◷</strong> Åbningstider</h3>
+          <p class="info-row"><strong>Tirsdag</strong><b>18:30–20:30</b></p>
+          <p class="info-row"><strong>Onsdag</strong><b>20:00–22:00</b></p>
+          <p class="info-row"><strong>Lørdag</strong><b>09:00–11:00</b></p>
+          <p class="info-row"><strong>Søndag</strong><b>08:00–12:00</b></p>
+          <a href="aabningstider.html">Se hele ugen og ferielukning →</a>
+        </article>
+        <article>
+          <h3><strong class="card-symbol">⌖</strong> Find os</h3>
+          <p>Skolesvinget 3, Snejbjerg<br>7400 Herning – ca. 5 km fra Herning Torv<br>Tlf. 50 20 61 10</p>
+          <a href="https://maps.google.com/?q=Skolesvinget+3+7400+Herning">Få rutevejledning →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="news">
+      <h2>Nyheder</h2>
+      <article>
+        <time datetime="2026-11-30">30.11.2026</time>
+        <div>
+          <h3>Booking af private arrangementer er lukket</h3>
+          <p>Vi mangler livreddere og arbejder på et nyt bookingsystem. Nye priser forventes fra 1. februar.</p>
+        </div>
+      </article>
+      <article>
+        <time datetime="2022-08-19">19.08.2022</time>
+        <div>
+          <h3>Lukket lørdag den 27. august</h3>
+          <p>Lukket pga. personalearrangement for livreddere og billetsælgere. Åbent som normalt søndag kl. 8–12.</p>
+        </div>
+      </article>
+      <article>
+        <time datetime="2022-03-22">22.03.2022</time>
+        <div>
+          <h3>Svømmedisko i påsken</h3>
+          <p>Svømmedisko blev flyttet til tirsdag den 12. april 2022, da den ikke blev holdt i vinterferien.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="light">
+      <h2>Øvelser</h2>
+      <p>Gratis træningsprogrammer på vandfaste tavler, som du kan bruge under offentlig svømning.</p>
+      <div class="cards">
+        <article>
+          <p class="card-symbol">≈</p>
+          <h3>AquaPunkt</h3>
+          <p>Træn hele kroppen med enkle øvelser i dit eget tempo.</p>
+        </article>
+        <article>
+          <p class="card-symbol">♡</p>
+          <h3>AquaMama</h3>
+          <p>Skånsom træning for gravide og nybagte mødre.</p>
+        </article>
+        <article>
+          <p class="card-symbol">➚</p>
+          <h3>CrawlFit</h3>
+          <p>Bliv bedre til crawl med øvelser, der styrker teknik og kondition.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dark">
+      <h2>Faciliteter</h2>
+      <p>Svømmehallen har det, du skal bruge til en god tur i vandet.</p>
+      <div class="cards">
+        <article>
+          <p class="card-symbol">♨</p>
+          <h3>Sauna</h3>
+          <p>Separate saunaer for damer og herrer ved omklædningen. Husk håndklæde på bænken – badetøj er ikke tilladt.</p>
+        </article>
+        <article>
+          <p class="card-symbol">☂</p>
+          <h3>Bruser</h3>
+          <p>Bruserne ligger lige ved omklædningen, så du hurtigt kommer fra tøjet og ud i vandet.</p>
+        </article>
+        <article>
+          <p class="card-symbol">⤴</p>
+          <h3>Vippe</h3>
+          <p>Prøv vippen og hop i vandet under opsyn af vores livreddere.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const burger = document.querySelector(".burger");
+    const nav = document.querySelector("#main-nav");
+
+    burger.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", isOpen);
+    });
+  </script>
 </body>
 </html>

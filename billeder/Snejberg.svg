@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1200 800">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #1b4d57;
+      }
+
+      .st1 {
+        fill: none;
+        stroke: #0fb4d6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 7.8px;
+      }
+    </style>
+  </defs>
+  <g id="Logo_maerke">
+    <path class="st0" d="M600.22,331.34H600.22c38.11,0,69,30.89,69,69h0c0,38.11-30.89,69-69,69h0c-38.1,0-69-30.89-69-69h0C531.22,362.23,562.12,331.34,600.22,331.34Z"/>
+    <path class="st1" d="M567.7,390.59c6.51,0,6.51-4.89,13.02-4.89s6.48,4.89,12.99,4.89,6.51-4.89,12.99-4.89,6.51,4.89,13.02,4.89,6.48-4.89,12.99-4.89"/>
+    <path class="st1" d="M567.7,410.09c6.51,0,6.51-4.89,13.02-4.89s6.48,4.89,12.99,4.89,6.51-4.89,12.99-4.89,6.51,4.89,13.02,4.89,6.48-4.89,12.99-4.89"/>
+  </g>
+</svg>
