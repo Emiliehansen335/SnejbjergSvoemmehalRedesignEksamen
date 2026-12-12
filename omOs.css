@@ -1,0 +1,284 @@
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: white;
+}
+
+h1, h2, h3 {
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+/* ===== UNDER-NAVIGATION ===== */
+
+.under-nav {
+    display: flex;
+    gap: 34px;
+    padding: 0 60px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.under-nav a {
+    color: #1B4D57;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 21px 0;
+    border-bottom: 3px solid transparent;
+}
+
+/* Aktiv underside og hover */
+.under-nav .aktiv,
+.under-nav a:hover {
+    border-bottom-color: #D67624;
+}
+
+
+/* ===== OM OS ===== */
+
+.om-os {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 50px 60px;
+}
+
+/* Venstre side */
+.om-os-tekst {
+    flex: 1;
+}
+
+.om-os-tekst h3 {
+    font-size: 34px;
+    color: #1B4D57;
+    margin-bottom: 21px;
+}
+
+.om-os-tekst p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 21px;
+}
+
+/* Link i brødteksten */
+.om-os-tekst a {
+    color: inherit;
+}
+
+.om-os-tekst a:hover {
+    color: #1B4D57;
+}
+
+/* Højre side */
+.om-os-billede {
+    flex: 1;
+}
+
+.om-os-billede img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    background-color: #0FB4D6;
+    color: #1B4D57;
+    padding: 40px 60px 15px;
+    font-size: 15px;
+}
+
+/* De fire kolonner */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* Overskrifter */
+.footer h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Tekst */
+.footer p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* Links */
+.footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Logo */
+.footer-logo {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+/* Følg os vises kun på mobil */
+.footer-følg {
+    display: none;
+}
+
+/* Sociale medier */
+.footer-knapper {
+    display: flex;
+    gap: 8px;
+}
+
+.footer .social-knap {
+    background-color: #D67624;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.footer .social-knap:hover {
+    background-color: #c0702a;
+}
+
+/* Genveje */
+.footer-genveje {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Nederste del */
+.footer-bund {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    border-top: 1px solid white;
+    padding-top: 15px;
+    color: white;
+    font-size: 12px;
+}
+
+.footer-bund p {
+    margin-bottom: 0;
+}
+
+/* Undervisningsformål */
+.footer-undervisning {
+    background-color: #1B4D57;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+
+/* ===== MOBILVERSION ===== */
+
+@media (max-width: 768px) {
+
+    /* Under-navigation */
+    .under-nav {
+        padding: 0 20px;
+        gap: 21px;
+        justify-content: space-between;
+    }
+
+    .under-nav a {
+        font-size: 13px;
+        padding: 16px 0;
+        letter-spacing: 0;
+    }
+
+    /* Om os */
+    .om-os {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .om-os-tekst h3 {
+        font-size: 21px;
+    }
+
+    .om-os-tekst p {
+        font-size: 16px;
+    }
+
+    .om-os-billede {
+        width: 100%;
+    }
+
+       /* ===== FOOTER MOBIL ===== */
+
+.footer {
+    padding: 25px 20px 15px;
+    font-size: 14px;
+}
+
+.footer-container {
+    flex-wrap: wrap;
+    gap: 20px;
+    position: relative;
+    padding-top: 85px;
+}
+
+/* Placering af logo øverst */
+.footer-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 180px;
+}
+
+/* De to kolonner */
+.footer-social {
+    flex: 1;
+}
+
+.footer-besøg {
+    flex: 1.3;
+}
+
+/* Vis Følg os */
+.footer-følg {
+    display: block;
+}
+
+/* Skjul de to andre kolonner */
+.footer-genveje,
+.footer-info {
+    display: none;
+}
+
+/* Knapper under hinanden */
+.footer-knapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* Nederste del */
+.footer-bund {
+    flex-direction: column;
+    text-align: center;
+    border-top: none;
+    gap: 8px;
+}
+
+
+}

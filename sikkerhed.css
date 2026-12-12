@@ -1,0 +1,137 @@
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: white;
+}
+
+h1, h2, h3 {
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+/* ===== UNDER-NAVIGATION ===== */
+
+.under-nav {
+    display: flex;
+    gap: 34px;
+    padding: 0 60px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.under-nav a {
+    color: #1B4D57;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 21px 0;
+    border-bottom: 3px solid transparent;
+}
+
+/* Aktiv underside og hover */
+.under-nav .aktiv,
+.under-nav a:hover {
+    border-bottom-color: #D67624;
+}
+
+
+/* ===== SIKKERHED ===== */
+
+.sikkerhed {
+    padding: 50px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* Rækker med tekst og billede */
+.sikkerhed-række {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+/* Bytter rundt på tekst og billede */
+.omvendt {
+    flex-direction: row-reverse;
+}
+
+
+/* ===== TEKST ===== */
+
+.sikkerhed-tekst {
+    flex: 1;
+}
+
+.sikkerhed-tekst h3 {
+    font-size: 34px;
+    color: #1B4D57;
+    margin-bottom: 21px;
+}
+
+.sikkerhed-tekst p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 21px;
+}
+
+
+/* ===== BILLEDER ===== */
+
+.sikkerhed-billede {
+    flex: 1;
+}
+
+.sikkerhed-billede img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* ===== MOBILVERSION ===== */
+
+@media (max-width: 768px) {
+
+    /* Under-navigation */
+    .under-nav {
+        padding: 0 20px;
+        gap: 21px;
+        justify-content: space-between;
+    }
+
+    .under-nav a {
+        font-size: 13px;
+        padding: 16px 0;
+        letter-spacing: 0;
+    }
+
+    /* Sikkerhed */
+    .sikkerhed {
+        padding: 40px 20px;
+        gap: 40px;
+    }
+
+    .sikkerhed-række,
+    .omvendt {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sikkerhed-tekst h3 {
+        font-size: 21px;
+    }
+
+    .sikkerhed-billede {
+        width: 100%;
+    }
+
+}
