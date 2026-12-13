@@ -82,6 +82,7 @@ header {
 nav {
   display: flex;
   gap: 40px;
+  padding: 20px 0;
 }
 
 nav a {
@@ -124,7 +125,7 @@ nav a:hover {
 .hero {
   padding-top: 120px;
   padding-bottom: 120px;
-  background: #e9e9e9 url("img/hero.jpg") center / cover;
+  background: #e9e9e9 url("billeder/ForsideBillede.webp") center / cover;
   color: #000;
 }
 
