@@ -46,7 +46,7 @@ h1, h2, h3 {
 
 .om-os {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 60px;
     padding: 50px 60px;
 }
@@ -84,10 +84,11 @@ h1, h2, h3 {
 
 .om-os-billede img {
     width: 100%;
-    height: auto;
+    height: 380px;
+    object-fit: cover;
+    object-position: center 25%;
     display: block;
 }
-
 /* ===== FOOTER ===== */
 
 .footer {
@@ -220,6 +221,9 @@ h1, h2, h3 {
 
     .om-os-billede {
         width: 100%;
+    }
+    .om-os-billede img {
+        height: 250px;
     }
 
        /* ===== FOOTER MOBIL ===== */

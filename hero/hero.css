@@ -14,7 +14,20 @@
     background-position: center;
     background-repeat: no-repeat;
 
-    color: black;
+    color: white;
+
+    position: relative;
+    isolation: isolate;
+}
+
+/* ===== MØRKT OVERLAY ===== */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: -1;
 }
 
 /* Overskrift */
@@ -49,27 +62,27 @@
 }
 
 .hero-priser {
-    background-image: url("");
+    background-image: url("../billeder/Priser.webp");
 }
 
 .hero-aktiviteter {
-    background-image: url("");
+    background-image: url("../billeder/aktiviteter.webp");
 }
 
 .hero-arrangementer {
     background-image: url("");
 }
 
-.hero-om-os {
-    background-image: url("");
+.hero-omOs {
+    background-image: url("../billeder/omOsHero.webp");
 }
 
-.hero-kontakt {
-    background-image: url("");
+.hero-kontaktOs {
+    background-image: url("../billeder/kontakt.webp");
 }
 
 .hero-sikkerhed {
-    background-image: url("");
+    background-image: url("../billeder/sikkerhed.webp");
 }
 
 
