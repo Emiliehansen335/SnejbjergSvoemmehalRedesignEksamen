@@ -1,0 +1,97 @@
+/* ===== FÆLLES HERO ===== */
+
+.hero {
+    min-height: 500px;
+    padding: 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-color: #e9e9e9;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: black;
+}
+
+/* Overskrift */
+.hero h1 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    max-width: 700px;
+}
+
+/* Underoverskrift */
+.hero h2 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+
+/* ===== HERO PÅ UNDERSIDER ===== */
+
+.hero-underside h2 {
+    margin-bottom: 0;
+}
+
+
+/* ===== BAGGRUNDSBILLEDER ===== */
+
+.hero-forside {
+    background-image: url("../billeder/ForsideBillede.jpeg");
+}
+
+.hero-priser {
+    background-image: url("");
+}
+
+.hero-aktiviteter {
+    background-image: url("");
+}
+
+.hero-arrangementer {
+    background-image: url("");
+}
+
+.hero-om-os {
+    background-image: url("");
+}
+
+.hero-kontakt {
+    background-image: url("");
+}
+
+.hero-sikkerhed {
+    background-image: url("");
+}
+
+
+/* ===== MOBILVERSION ===== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero-underside {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        margin-bottom: 13px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+}

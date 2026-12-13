@@ -12,9 +12,12 @@
     
         <!-- CSS -->
         <link rel="stylesheet" href="kontaktOs.css">
+        <link rel="stylesheet" href="navigation/navigation.css">
         <link rel="stylesheet" href="footer/footer.css">
-    
+        <link rel="stylesheet" href="hero/hero.css">
+
         <!-- JavaScript -->
+        <script src="navigation/navigation.js" defer></script>
         <script src="footer/footer.js" defer></script>
     
         <title>Kontakt os</title>
@@ -22,6 +25,39 @@
 <body>
 
     <main>
+<!-- ===== GLOBAL NAVIGATION ===== -->
+
+<header class="hoved-header">
+
+    <a href="index.html" class="logo">
+        <img src="billeder/Logo-Snejbjerg-Svoemmehal.svg"
+             alt="Snejbjerg Svømmehal">
+    </a>
+
+    <button class="burger"
+            aria-label="Åbn eller luk menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+    </button>
+
+    <nav id="main-nav" aria-label="Hovednavigation">
+
+        <a href="priser.html">Priser</a>
+        <a href="aktiviteter.html">Aktiviteter</a>
+        <a href="arrangementer.html">Arrangementer</a>
+        <a href="omOs.html">Om os</a>
+
+    </nav>
+
+</header>
+<!-- ===== HERO ===== -->
+<section class="hero hero-kontaktOs">
+
+    <h1>Kontakt os</h1>
+
+    <h2>Hvis du har spørgsmål</h2>
+
+</section>
 
         <!-- ===== UNDER-NAVIGATION ===== -->
 
@@ -114,6 +150,8 @@
 
  
     </main>
+        <!-- ===== FOOTER ===== -->
+
     <div id="footer"></div>
 
 </body>
