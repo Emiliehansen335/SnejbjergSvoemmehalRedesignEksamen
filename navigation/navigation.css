@@ -59,7 +59,7 @@
 }
 
 
-/* ===== MOBILVERSION ===== */
+/* ===== NAVIGATION MOBIL ===== */
 
 @media (max-width: 768px) {
 
@@ -68,33 +68,60 @@
     }
 
     .logo img {
-        height: 44px;
+        height: 45px;
     }
 
     .burger {
         display: block;
     }
 
+    /* Dropdown-menu */
     #main-nav {
         display: none;
         position: absolute;
         top: 100%;
-        right: 20px;
-        left: 20px;
-        z-index: 10;
+        left: 0;
+        right: 0;
+        z-index: 100;
+
         flex-direction: column;
         gap: 0;
-        padding: 16px;
+        padding: 10px 20px 20px;
+
         background-color: #0FB4D6;
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
     }
 
+    /* Åben menu */
     #main-nav.open {
         display: flex;
     }
 
+    /* Navigationslinks */
     #main-nav a {
-        font-size: 16px;
-        padding: 12px 0;
+        font-size: 18px;
+        padding: 14px 12px;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        border-left: 3px solid transparent;
     }
 
+    /* Aktiv side og hover */
+    #main-nav a.aktiv,
+    #main-nav a:hover {
+        border-left-color: #D67624;
+        border-bottom-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Fjern sidste skillelinje */
+    #main-nav a:last-child {
+        border-bottom: none;
+    }
+
+    /* Skift burgerikon til kryds */
+    .burger[aria-expanded="true"] {
+        background:
+            linear-gradient(45deg, transparent 45%, white 45%, white 55%, transparent 55%),
+            linear-gradient(-45deg, transparent 45%, white 45%, white 55%, transparent 55%);
+    }
 }
