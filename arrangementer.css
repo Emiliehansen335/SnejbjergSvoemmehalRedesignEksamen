@@ -17,28 +17,6 @@ h1, h2 {
 }
 
 
-/* ===== HERO ===== */
-
-.hero.hero-arrangementer {
-    min-height: 240px;
-    padding: 40px 60px;
-    background-image: url("billeder/arrangmenterHeader.webp");
-}
-
-.hero.hero-arrangementer h1 {
-    max-width: 700px;
-    margin-bottom: 8px;
-    font-size: 21px;
-}
-
-.hero.hero-arrangementer h2 {
-    margin-bottom: 0;
-    font-size: 18px;
-}
-
-
-
-
 /* ===== PRIVATE ARRANGEMENTER ===== */
 
 .private-arrangementer {
@@ -143,19 +121,6 @@ h1, h2 {
 /* ===== MOBIL ===== */
 
 @media (max-width: 768px) {
-    .hero.hero-arrangementer {
-        min-height: 240px;
-        padding: 40px 20px;
-    }
-
-    .hero.hero-arrangementer h1 {
-        font-size: 21px;
-    }
-
-    .hero.hero-arrangementer h2 {
-        font-size: 18px;
-    }
-
     .arrangement-faner {
         gap: 18px;
         margin: 0 8px;
