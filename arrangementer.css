@@ -58,46 +58,40 @@ h1, h2 {
 
 .pristabel {
     width: 100%;
-    border-collapse: collapse;
     color: #1B4D57;
     font-size: 14px;
     text-align: left;
 }
 
-.pristabel th,
-.pristabel td {
+.pristabel-række {
+    display: grid;
+    grid-template-columns: 28% 36% 36%;
+}
+
+.pristabel-række > div {
     padding: 10px 14px;
     border-bottom: 1px solid #DCE8EA;
 }
 
-.pristabel thead {
+.pristabel-header {
     background-color: #1B4D57;
     color: white;
     text-align: center;
     text-transform: uppercase;
 }
 
-.pristabel thead th {
+.pristabel-header > div {
     padding: 10px;
     font-size: 10px;
     letter-spacing: 0.4px;
 }
 
-.pristabel thead th:first-child {
-    width: 28%;
-}
-
-.pristabel tbody th {
-    width: 28%;
+.pristabel .pris-label {
     font-size: 12px;
     font-weight: 500;
 }
 
-.pristabel td {
-    width: 36%;
-}
-
-.pristabel td:last-child {
+.pristabel .pris-stor {
     background-color: rgba(15, 180, 214, 0.13);
     font-weight: 700;
 }
