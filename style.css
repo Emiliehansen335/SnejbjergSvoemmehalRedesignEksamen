@@ -1,32 +1,43 @@
+/* ===== RESET ===== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+
+/* ===== TYPOGRAFI ===== */
+
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: #1b4d57;
+  color: #1B4D57;
 }
 
-h1,
-h2,
-h3,
-h4 {
-  font-family: "Poppins", sans-serif;
+h1, h2, h3, h4 {
+  font-family: 'Open Sans', sans-serif;
   line-height: 1.25;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 55px;
 }
 
 h2 {
-  font-size: 28px;
+  font-size: 34px;
   margin-bottom: 16px;
 }
 
 h3 {
-  font-size: 18px;
+  font-size: 21px;
   margin-bottom: 8px;
+}
+
+h4 {
+  font-size: 16px;
 }
 
 a {
@@ -39,12 +50,14 @@ img {
   max-width: 100%;
 }
 
-header,
-section,
-footer {
+
+/* ===== FÆLLES SPACING ===== */
+
+section {
   padding: 64px 12%;
 }
 
+<<<<<<< HEAD
 header {
   position: relative;
   display: flex;
@@ -108,37 +121,34 @@ nav a:hover {
     linear-gradient(#fff, #fff) center / 28px 3px no-repeat,
     linear-gradient(#fff, #fff) bottom / 28px 3px no-repeat;
 }
+=======
+/* ===== KNAPPER ===== */
+>>>>>>> 2ed7654354b71be97d9c4a401da446a6d72c7c79
 
 .button {
   display: inline-block;
   padding: 10px 32px;
   border-radius: 8px;
-  background: #d67624;
-  color: #fff;
+  background-color: #D67624;
+  color: white;
   font-weight: 600;
 }
 
 .button:hover {
-  background: #b9611a;
+  background-color: #b9611a;
 }
 
+<<<<<<< HEAD
 .hero {
   padding-top: 120px;
   padding-bottom: 120px;
   background: #e9e9e9 url("billeder/ForsideBillede.webp") center / cover;
   color: #000;
 }
+=======
+>>>>>>> 2ed7654354b71be97d9c4a401da446a6d72c7c79
 
-.hero h1 {
-  max-width: 560px;
-  font-size: 40px;
-  margin-bottom: 16px;
-}
-
-.hero p {
-  font-size: 20px;
-  margin-bottom: 24px;
-}
+/* ===== INTRO ===== */
 
 .intro {
   display: grid;
@@ -155,17 +165,23 @@ nav a:hover {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: #e9e9e9;
+  background-color: #e9e9e9;
 }
 
+
+/* ===== BAGGRUNDSFARVER ===== */
+
 .light {
-  background: #b5e7f2;
+  background-color: #b5e7f2;
 }
 
 .dark {
-  background: #1b4d57;
-  color: #fff;
+  background-color: #1B4D57;
+  color: white;
 }
+
+
+/* ===== KORT ===== */
 
 .cards {
   display: grid;
@@ -180,14 +196,14 @@ nav a:hover {
 
 .cards article {
   padding: 28px;
-  background: #fff;
-  color: #1b4d57;
+  background-color: white;
+  color: #1B4D57;
   border-radius: 16px;
 }
 
 .cards .card-symbol {
   margin-right: 8px;
-  font-size: 22px;
+  font-size: 21px;
   color: #308596;
 }
 
@@ -220,9 +236,12 @@ nav a:hover {
 }
 
 .cards article > a {
-  color: #d67624;
+  color: #D67624;
   font-weight: 600;
 }
+
+
+/* ===== NYHEDER ===== */
 
 .news article {
   display: grid;
@@ -230,68 +249,104 @@ nav a:hover {
   gap: 24px;
   padding: 20px 28px;
   margin-bottom: 8px;
-  background: #b5e7f2;
+  background-color: #b5e7f2;
 }
 
 .news h3 {
   margin-bottom: 4px;
 }
 
-@media (max-width: 600px) {
-  header,
-  section{
-    padding: 40px 24px;
-  }
+.news time {
+  font-size: 14px;
+}
 
-  header {
-    padding-top: 8px;
-    padding-bottom: 8px;
-  }
 
-  .burger {
-    display: block;
-  }
+/* ===== MOBILVERSION ===== */
 
-  nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 24px;
-    left: 24px;
-    z-index: 1;
-    flex-direction: column;
-    gap: 0;
-    padding: 8px 16px;
-    background: #0fb4d6;
-  }
+@media (max-width: 768px) {
 
-  nav.open {
-    display: flex;
-  }
+  /* Typografi */
 
-  nav a {
-    padding: 10px 0;
-  }
-
-  .hero {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
+  h1 {
+      font-size: 34px;
   }
 
   h2 {
-    font-size: 24px;
+      font-size: 21px;
   }
+
+  h3 {
+      font-size: 16px;
+  }
+
+
+  /* Spacing */
+
+  section {
+    padding: 40px 20px;
+}
+
+
+  /* Navigation */
+
+  header {
+      padding-top: 8px;
+      padding-bottom: 8px;
+  }
+
+  .burger {
+      display: block;
+  }
+
+  nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 20px;
+      left: 20px;
+      z-index: 1;
+      flex-direction: column;
+      gap: 0;
+      padding: 8px 16px;
+      background-color: #0FB4D6;
+  }
+
+  nav.open {
+      display: flex;
+  }
+
+  nav a {
+      padding: 10px 0;
+  }
+
+
+  /* Hero */
+
+  .hero {
+      padding-top: 80px;
+      padding-bottom: 80px;
+  }
+
+
+  /* Intro */
+
+  .intro {
+      grid-template-columns: 1fr;
+      gap: 20px;
+  }
+
+
+  /* Kort */
 
   .cards {
-    grid-template-columns: 1fr;
+      grid-template-columns: 1fr;
   }
 
+
+  /* Nyheder */
+
   .news article {
-    grid-template-columns: 1fr;
-    gap: 4px;
+      grid-template-columns: 1fr;
+      gap: 4px;
   }
 }

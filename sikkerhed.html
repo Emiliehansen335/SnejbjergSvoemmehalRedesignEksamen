@@ -12,15 +12,52 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="sikkerhed.css">
+    <link rel="stylesheet" href="navigation/navigation.css">
     <link rel="stylesheet" href="footer/footer.css">
+    <link rel="stylesheet" href="hero/hero.css">
 
     <!-- JavaScript -->
+    <script src="navigation/navigation.js" defer></script>
     <script src="footer/footer.js" defer></script>
 
     <title>Sikkerhed</title>
 </head>
 <body>
 
+<!-- ===== NAVIGATION ===== -->
+
+<header class="hoved-header">
+
+    <a href="index.html" class="logo">
+        <img src="billeder/Logo-Snejbjerg-Svoemmehal.svg"
+             alt="Snejbjerg Svømmehal">
+    </a>
+
+    <button class="burger"
+            aria-label="Åbn eller luk menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+    </button>
+
+    <nav id="main-nav" aria-label="Hovednavigation">
+
+        <a href="priser.html">Priser</a>
+        <a href="aktiviteter.html">Aktiviteter</a>
+        <a href="arrangementer.html">Arrangementer</a>
+        <a href="omOs.html">Om os</a>
+
+    </nav>
+
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero hero-sikkerhed">
+
+    <h1>Sikkerhed</h1>
+
+    <h2>Tryghed under hele besøget</h2>
+
+</section>
     <main>
 
         <!-- ===== UNDER-NAVIGATION ===== -->
@@ -115,7 +152,7 @@
 
     </main>
 
-    <!-- ===== GLOBAL FOOTER ===== -->
+    <!-- ===== FOOTER ===== -->
 
     <div id="footer"></div>
 
