@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arrangementer | Snejbjerg Svømmehal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="arrangementer.css">
+    <link rel="stylesheet" href="navigation/navigation.css">
+    <link rel="stylesheet" href="hero/hero.css">
+    <link rel="stylesheet" href="footer/footer.css">
+
+    <script src="navigation/navigation.js" defer></script>
+    <script src="footer/footer.js" defer></script>
+</head>
+<body>
+    <header class="hoved-header">
+        <a href="index.html" class="logo">
+            <img src="logo/Logo-Snejbjerg-Svoemmehal.svg" alt="Snejbjerg Svømmehal">
+        </a>
+
+        <button class="burger"
+                aria-label="Åbn eller luk menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+        </button>
+
+        <nav id="main-nav" aria-label="Hovednavigation">
+            <a href="priser.html">Priser</a>
+            <a href="aktiviteter.html">Aktiviteter</a>
+            <a href="arrangementer.html" class="aktiv" aria-current="page">Arrangementer</a>
+            <a href="omOs.html">Om os</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-arrangementer">
+            <h1>Privat arrangementer</h1>
+            <h2>Fejr dagen i vandet</h2>
+        </section>
+
+
+
+        <section class="private-arrangementer" id="private-arrangementer">
+            <h2>Vælg størrelsen på jeres fest</h2>
+
+            <div class="pristabel-wrapper">
+                <table class="pristabel">
+                    <thead>
+                        <tr>
+                            <th scope="col" aria-label="Information"></th>
+                            <th scope="col">Lille</th>
+                            <th scope="col">Stor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Pris i dag</th>
+                            <td>899 kr.</td>
+                            <td>1.399 kr.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Gæster i dag</th>
+                            <td>Op til 28</td>
+                            <td>Op til 40</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Livreddere</th>
+                            <td>1</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Fra 1. februar</th>
+                            <td>995 kr. - op til 30</td>
+                            <td>1.595 kr. - op til 50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Inkluderet</th>
+                            <td>Vandlegetøj, rutsjebane, sauna</td>
+                            <td>Vandlegetøj, rutsjebane, sauna</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="ansvarsfordeling" aria-label="Ansvarsfordeling">
+            <article class="ansvarskort ansvarskort-os">
+                <h2>Det sørger vi for</h2>
+                <ul>
+                    <li>Livredder(e)</li>
+                    <li>Vandlegetøj og rutsjebane</li>
+                    <li>Adgang til sauna</li>
+                    <li>Borde og stole (I stiller selv op)</li>
+                </ul>
+            </article>
+
+            <article class="ansvarskort ansvarskort-jer">
+                <h2>Det sørger I for</h2>
+                <ul>
+                    <li>Booking i god tid og invitationer</li>
+                    <li>En voksen til stede under hele arrangementet</li>
+                    <li>Evt. mad – kun engangsservice</li>
+                    <li>Opstilling, oprydning og rengøring</li>
+                    <li>Evt. lege og konkurrencer</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+</body>
+</html>
