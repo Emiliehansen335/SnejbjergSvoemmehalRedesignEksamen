@@ -1,4 +1,4 @@
-/* ===== RESET ===== */
+/* ===== RESET OG TYPOGRAFI ===== */
 
 * {
     margin: 0;
@@ -8,12 +8,30 @@
 
 body {
     font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1B4D57;
     background-color: white;
 }
 
 h1, h2, h3 {
     font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+    line-height: 1.3;
 }
+
+h1 {
+    font-size: 55px;
+}
+
+h2 {
+    font-size: 34px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
 
 /* ===== UNDER-NAVIGATION ===== */
 
@@ -33,9 +51,11 @@ h1, h2, h3 {
     letter-spacing: 1px;
     padding: 21px 0;
     border-bottom: 3px solid transparent;
+    white-space: nowrap;
 }
 
 /* Aktiv underside og hover */
+
 .under-nav .aktiv,
 .under-nav a:hover {
     border-bottom-color: #D67624;
@@ -48,10 +68,12 @@ h1, h2, h3 {
     padding: 50px 60px;
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: 60px;
 }
 
-/* Rækker med tekst og billede */
+
+/* ===== RÆKKER MED TEKST OG BILLEDE ===== */
+
 .sikkerhed-række {
     display: flex;
     align-items: flex-start;
@@ -59,7 +81,8 @@ h1, h2, h3 {
 }
 
 /* Bytter rundt på tekst og billede */
-.omvendt {
+
+.sikkerhed-række.omvendt {
     flex-direction: row-reverse;
 }
 
@@ -68,10 +91,11 @@ h1, h2, h3 {
 
 .sikkerhed-tekst {
     flex: 1;
+    min-width: 0;
 }
 
+.sikkerhed-tekst h2,
 .sikkerhed-tekst h3 {
-    font-size: 34px;
     color: #1B4D57;
     margin-bottom: 21px;
 }
@@ -87,6 +111,7 @@ h1, h2, h3 {
 
 .sikkerhed-billede {
     flex: 1;
+    min-width: 0;
 }
 
 .sikkerhed-billede img {
@@ -102,15 +127,51 @@ h1, h2, h3 {
 }
 
 
-/* ===== MOBILVERSION ===== */
+/* ===== TABLET ===== */
+
+@media (max-width: 1024px) {
+
+    .under-nav {
+        padding: 0 40px;
+        gap: 30px;
+    }
+
+    .sikkerhed {
+        padding: 40px;
+        gap: 40px;
+    }
+
+    .sikkerhed-række {
+        gap: 30px;
+    }
+
+}
+
+
+/* ===== MOBIL ===== */
 
 @media (max-width: 768px) {
 
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+
     /* Under-navigation */
+
     .under-nav {
         padding: 0 20px;
         gap: 21px;
         justify-content: space-between;
+        overflow-x: auto;
     }
 
     .under-nav a {
@@ -119,24 +180,43 @@ h1, h2, h3 {
         letter-spacing: 0;
     }
 
+
     /* Sikkerhed */
+
     .sikkerhed {
         padding: 40px 20px;
         gap: 40px;
     }
 
     .sikkerhed-række,
-    .omvendt {
+    .sikkerhed-række.omvendt {
         flex-direction: column;
         gap: 20px;
     }
 
-    .sikkerhed-tekst h3 {
-        font-size: 21px;
+
+    /* Tekst */
+
+    .sikkerhed-tekst {
+        width: 100%;
+        flex: none;
     }
+
+    .sikkerhed-tekst p {
+        font-size: 16px;
+    }
+
+
+    /* Billeder */
 
     .sikkerhed-billede {
         width: 100%;
+        flex: none;
+    }
+
+    .sikkerhed-billede img {
+        height: 250px;
     }
 
 }
+
