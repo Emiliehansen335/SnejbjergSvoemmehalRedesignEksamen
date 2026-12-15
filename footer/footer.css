@@ -70,6 +70,18 @@
     gap: 10px;
 }
 
+/* Hover-effekt på genveje */
+
+.footer-genveje a {
+    width: fit-content;
+    padding-bottom: 4px;
+    border-bottom: 3px solid transparent;
+}
+
+.footer-genveje a:hover {
+    border-bottom-color: #D67624;
+}
+
 /* Nederste del */
 .footer-bund {
     display: flex;
