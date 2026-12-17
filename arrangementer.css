@@ -19,22 +19,27 @@ body {
     background-color: white;
 }
 
-h1, h2, h3 {
+body h1, body h2, body h3 {
     font-family: 'Open Sans', sans-serif;
     font-weight: 700;
     line-height: 1.3;
 }
 
-h1 {
+body h1 {
     font-size: 55px;
 }
 
-h2 {
+body h2 {
     font-size: 34px;
+   color: #1B4D57;
 }
 
-h3 {
+body h3 {
     font-size: 21px;
+}
+
+body p {
+    font-size: 16px;
 }
 
 /* ===== TILBAGE TIL TOPPEN ===== */
@@ -201,15 +206,15 @@ h3 {
 
 @media (max-width: 768px) {
 
-    h1 {
+    body h1 {
         font-size: 34px;
     }
 
-    h2 {
+    body h2 {
         font-size: 21px;
     }
 
-    h3 {
+    body h3 {
         font-size: 16px;
     }
 
