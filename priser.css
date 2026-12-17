@@ -1,4 +1,5 @@
-/* Optimering af koden med hjælp fra Chatgpt og Copilot */
+/* Optimering af koden med hjælp fra ChatGPT og Copilot */
+
 /* ===== RESET OG TYPOGRAFI ===== */
 
 * {
@@ -9,7 +10,7 @@
 
 html {
     scroll-behavior: smooth;
-  }
+}
 
 body {
     font-family: 'Inter', sans-serif;
@@ -45,37 +46,38 @@ h4 {
     font-size: 16px;
 }
 
+
 /* ===== TILBAGE TIL TOPPEN ===== */
 
 .til-top {
     position: fixed;
     bottom: 30px;
     right: 30px;
-  
+
     width: 50px;
     height: 50px;
-  
+
     background-color: #D67624;
     color: white;
     border-radius: 50%;
-  
+
     display: flex;
     justify-content: center;
     align-items: center;
-  
+
     font-size: 21px;
     z-index: 1000;
-  }
-  
-  .til-top:hover {
+}
+
+.til-top:hover {
     background-color: #b9611a;
-  }
-  
-  .genvejsbanner:focus-visible,
-  .til-top:focus-visible {
+}
+
+.genvejsbanner:focus-visible,
+.til-top:focus-visible {
     outline: 3px solid #D67624;
     outline-offset: -3px;
-  }
+}
 
 
 /* ===== FÆLLES STYLING ===== */
@@ -85,10 +87,8 @@ h4 {
     padding: 50px 60px;
 }
 
-.billetpriser h2,
-.billetpriser h3,
-.praktisk-info h2,
-.praktisk-info h3 {
+.billetpriser > h2,
+.praktisk-info > h2 {
     color: #1B4D57;
     margin-bottom: 30px;
 }
@@ -127,7 +127,7 @@ h4 {
 
 /* Overskrifter i priskortene */
 
-.pris-kort h4 {
+.pris-kort h3 {
     font-size: 13px;
     color: inherit;
     text-transform: uppercase;
@@ -135,7 +135,7 @@ h4 {
     margin-bottom: 20px;
 }
 
-.voksen h4 {
+.voksen h3 {
     color: #0FB4D6;
 }
 
@@ -215,8 +215,7 @@ h4 {
 
 /* Overskrifter */
 
-.info-kort h3,
-.info-kort h4 {
+.info-kort h3 {
     font-size: 21px;
     color: #1B4D57;
     margin-bottom: 12px;
@@ -263,6 +262,7 @@ h4 {
 .privat-arrangement h2,
 .privat-arrangement h3 {
     color: white;
+    font-size: 21px;
 }
 
 
@@ -341,10 +341,8 @@ h4 {
         padding: 40px 20px;
     }
 
-    .billetpriser h2,
-    .billetpriser h3,
-    .praktisk-info h2,
-    .praktisk-info h3 {
+    .billetpriser > h2,
+    .praktisk-info > h2 {
         margin-bottom: 20px;
     }
 
@@ -360,6 +358,11 @@ h4 {
     .pris-kort,
     .info-kort {
         padding: 24px;
+    }
+
+    .pris-kort h3 {
+        font-size: 13px;
+        margin-bottom: 20px;
     }
 
 
@@ -380,8 +383,7 @@ h4 {
 
     /* Praktisk info */
 
-    .info-kort h3,
-    .info-kort h4 {
+    .info-kort h3 {
         font-size: 16px;
         margin-bottom: 12px;
     }
@@ -400,6 +402,11 @@ h4 {
         gap: 20px;
     }
 
+    .privat-arrangement h2,
+    .privat-arrangement h3 {
+        font-size: 16px;
+    }
+
     .arrangement-knap {
         font-size: 16px;
         padding: 16px 20px;
@@ -407,24 +414,25 @@ h4 {
         letter-spacing: 0;
     }
 
-      /* Tilbage til toppen */
 
-  .til-top {
-    bottom: 20px;
-    right: 20px;
-    width: 44px;
-    height: 44px;
-  }
+    /* Tilbage til toppen */
+
+    .til-top {
+        bottom: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+    }
 
 }
+
 
 /* ===== REDUCERET BEVÆGELSE ===== */
 
 @media (prefers-reduced-motion: reduce) {
 
     html {
-      scroll-behavior: auto;
+        scroll-behavior: auto;
     }
-  
-  }
 
+}
