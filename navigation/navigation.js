@@ -1,3 +1,4 @@
+/* Optimering af koden med hjælp fra Chatgpt og Copilot */
 /* ===== INDLÆS NAVIGATION ===== */
 
 fetch("navigation/navigation.html")
