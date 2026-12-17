@@ -14,7 +14,7 @@ body {
   font-family: 'Inter', sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: #1B4D57;
+  color: #000000;
   background-color: white;
 }
 
@@ -22,6 +22,7 @@ h1, h2, h3, h4 {
   font-family: 'Open Sans', sans-serif;
   font-weight: 700;
   line-height: 1.3;
+  color: #1B4D57;
 }
 
 h1 {
@@ -55,7 +56,8 @@ img {
 
 /* ===== FÆLLES SPACING ===== */
 
-main section:not(.hero) {
+main section:not(.hero),
+#praktiske-informationer {
   padding: 50px 60px;
 }
 
@@ -64,16 +66,19 @@ main section:not(.hero) {
 
 .button {
   display: inline-block;
-  padding: 10px 32px;
-  border-radius: 4px;
+  padding: 12px 45px;
+  border-radius: 30px;
+
   background-color: #D67624;
   color: white;
-  font-size: 16px;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 21px;
   font-weight: 600;
 }
 
 .button:hover {
-  background-color: #b9611a;
+  background-color: #c0702a;
 }
 
 
@@ -207,6 +212,10 @@ main section:not(.hero) {
   color: white;
 }
 
+.dark h2 {
+  color: white;
+}
+
 
 /* ===== KORT ===== */
 
@@ -227,7 +236,7 @@ main section:not(.hero) {
 .cards article {
   padding: 30px;
   background-color: white;
-  color: #1B4D57;
+  color: #000000;
   border-radius: 4px;
   border-top: 4px solid #0FB4D6;
 
@@ -283,6 +292,14 @@ main section:not(.hero) {
   margin-bottom: 21px;
 }
 
+/* Tekst i venstre side */
+
+.cards article > p.info-row strong {
+  font-weight: 400;
+}
+
+/* Priser og tidspunkter i højre side */
+
 .cards article > p.info-row b {
   text-align: right;
   font-weight: 600;
@@ -336,7 +353,8 @@ main section:not(.hero) {
 
 @media (max-width: 1024px) {
 
-  main section:not(.hero) {
+  main section:not(.hero),
+  #praktiske-informationer {
     padding: 40px;
   }
 
@@ -404,10 +422,18 @@ main section:not(.hero) {
     font-size: 16px;
   }
 
+  /* Knapper */
+
+.button {
+  padding: 10px 30px;
+  font-size: 16px;
+}
+
 
   /* Fælles spacing */
 
-  main section:not(.hero) {
+  main section:not(.hero),
+  #praktiske-informationer {
     padding: 40px 20px;
   }
 

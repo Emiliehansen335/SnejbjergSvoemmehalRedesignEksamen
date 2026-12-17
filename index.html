@@ -30,33 +30,13 @@
 
 </head>
 
+
+
 <body id="top">
 
     <!-- ===== NAVIGATION ===== -->
 
-    <header class="hoved-header">
-
-        <a href="index.html" class="logo">
-            <img src="logo/Logo-Snejbjerg-Svoemmehal.svg"
-                 alt="Snejbjerg Svømmehal">
-        </a>
-
-        <button class="burger"
-                aria-label="Åbn eller luk menu"
-                aria-expanded="false"
-                aria-controls="main-nav">
-        </button>
-
-        <nav id="main-nav" aria-label="Hovednavigation">
-
-            <a href="priser.html">Priser</a>
-            <a href="aktiviteter.html">Aktiviteter</a>
-            <a href="arrangementer.html">Arrangementer</a>
-            <a href="omOs.html">Om os</a>
-
-        </nav>
-
-    </header>
+<div id="navigation"></div>
 
     <main>
 
@@ -67,6 +47,8 @@
             <h1>Velkommen til Snejbjerg Svømmehal</h1>
 
             <h2>Herning Kommunes billigste svømmehal</h2>
+
+            <a href="priser.html" class="button">Bestil her</a>
 
         </section>
 
@@ -109,7 +91,7 @@
 
         <!-- ===== PRAKTISKE INFORMATIONER ===== -->
 
-        <section class="light" id="praktiske-informationer">
+        <div class="light" id="praktiske-informationer">
 
             <div class="cards">
 
@@ -202,68 +184,61 @@
 
             </div>
 
-        </section>
+        </div>
 
 
-        <!-- ===== NYHEDER ===== -->
+ <!-- ===== NYHEDER ===== -->
 
-        <section class="news">
+<section class="news">
 
-            <h2>Nyheder</h2>
+    <h2>Nyheder</h2>
 
-            <article>
+    <!-- Nyhed 1 -->
+    <article>
+        <time datetime="2026-03-27">27.03.2026</time>
 
-                <time datetime="2026-11-30">30.11.2026</time>
+        <div>
+            <h3>Sæsonafslutning 2026</h3>
 
-                <div>
+            <p>
+                Årets sæsonafslutning og mærkedag gav børnene
+                mulighed for at tage forskellige svømmeprøver.
+            </p>
+        </div>
+    </article>
 
-                    <h3>Booking af private arrangementer er lukket</h3>
 
-                    <p>
-                        Vi mangler livreddere og arbejder på et nyt
-                        bookingsystem. Nye priser forventes fra 1. februar.
-                    </p>
+    <!-- Nyhed 2 -->
+    <article>
+        <time datetime="2025-12-01">01.12.2025</time>
 
-                </div>
+        <div>
+            <h3>Julebrev sæson 2025/26</h3>
 
-            </article>
+            <p>
+                Julelys, nissehuer og julepynt skaber hyggelige
+                rammer omkring svømmeundervisningen.
+            </p>
+        </div>
+    </article>
 
-            <article>
 
-                <time datetime="2022-08-19">19.08.2022</time>
+    <!-- Nyhed 3 -->
+    <article>
+        <time datetime="2024-09-18">18.09.2024</time>
 
-                <div>
+        <div>
+            <h3>Korpset i Snejbjerg Svømmehal</h3>
 
-                    <h3>Lukket lørdag den 27. august</h3>
+            <p>
+                Svømmehallen dannede ramme om en del af
+                optagelserne til TV-programmet Korpset.
+            </p>
 
-                    <p>
-                        Lukket pga. personalearrangement for livreddere
-                        og billetsælgere. Åbent som normalt søndag kl. 8–12.
-                    </p>
+        </div>
+    </article>
 
-                </div>
-
-            </article>
-
-            <article>
-
-                <time datetime="2022-03-22">22.03.2022</time>
-
-                <div>
-
-                    <h3>Svømmedisko i påsken</h3>
-
-                    <p>
-                        Svømmedisko blev flyttet til tirsdag den 12. april
-                        2022, da den ikke blev holdt i vinterferien.
-                    </p>
-
-                </div>
-
-            </article>
-
-        </section>
-
+</section>
 
         <!-- ===== ØVELSER ===== -->
 
