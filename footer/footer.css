@@ -5,7 +5,7 @@
     color: #1B4D57;
     padding: 40px 60px 15px;
     font-family: 'Inter', sans-serif;
-    font-size: 15px;
+    font-size: 16px;
 }
 
 /* De fire kolonner */
@@ -91,7 +91,7 @@
     border-top: 1px solid white;
     padding-top: 15px;
     color: white;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .footer-bund p {
@@ -114,7 +114,7 @@
 
     .footer {
         padding: 25px 20px 15px;
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .footer-container {
