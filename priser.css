@@ -269,20 +269,19 @@ h4 {
 /* Knap */
 
 .arrangement-knap {
-    background-color: #D67624;
-    color: white;
-    padding: 20px;
-    border-radius: 4px;
-
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 16px;
-    font-weight: 700;
-    letter-spacing: 1px;
-
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 15px;
+
+    background-color: #D67624;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 30px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .arrangement-knap:hover {
